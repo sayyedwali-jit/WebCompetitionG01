@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechKart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <img src="JIT-Logo.png" class="logo">
+  <h1>TechKart</h1>
+  <img src="CoDept-Logo.png" class="logo">
+</header>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+
+  <a href="cart.html">
+    🛒 Cart <span id="cartCount">0</span>
+  </a>
+
+  <a href="#contact">Contact</a>
+  <a href="#" onclick="showDev()">Developer</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <h2>Welcome to TechKart</h2>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+<h2 class="title">Products</h2>
+
+<div class="products">
+
+  <div class="card">
+    <img src="bag.jpeg" onclick="openPopup(this.src)">
+    <h3>Traveller Bag</h3>
+    <p class="desc">High quality product.</p>
+    <p>₹999</p>
+    <button onclick="addCart(this)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="buds.jpg" onclick="openPopup(this.src)">
+    <h3>Earbuds</h3>
+    <p class="desc">Smart audio experience.</p>
+    <p>₹1499</p>
+    <button onclick="addCart(this)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="iphone.jpeg" onclick="openPopup(this.src)">
+    <h3>iPhone 16</h3>
+    <p class="desc">Premium smartphone.</p>
+    <p>₹1999</p>
+    <button onclick="addCart(this)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="fitness.jpeg" onclick="openPopup(this.src)">
+    <h3>Fitness Runner</h3>
+    <p class="desc">Comfort running shoes.</p>
+    <p>₹1999</p>
+    <button onclick="addCart(this)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="headphones.jpg" onclick="openPopup(this.src)">
+    <h3>Bluetooth Headphone</h3>
+    <p class="desc">Deep bass sound.</p>
+    <p>₹1999</p>
+    <button onclick="addCart(this)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="smartwatch.webp" onclick="openPopup(this.src)">
+    <h3>Smart Watch</h3>
+    <p class="desc">Track fitness & health.</p>
+    <p>₹1999</p>
+    <button onclick="addCart(this)">Add to Cart</button>
+  </div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: support@techkart.com</p>
+<p>Contact: +91 9653245001</p>
+</section>
+
+<!-- DEVELOPER -->
+<section id="developer" style="display:none;">
+<h2 class="title">Developer Team</h2>
+
+<div class="dev">
+<img src="ayan.jpg">
+<h3>SK AYAN ALI</h3>
+<p>Roll No: 34</p>
+</div>
+
+<div class="dev">
+<img src="affan.jpg">
+<h3>MD AFFAN</h3>
+<p>Roll No: 58</p>
+<p>Basic personal/academic information :CEH (Certified Ethical Hacker From: Drop Org ) </p>
+</div>
+
+</section>
+
+<!-- IMAGE POPUP -->
+<div id="popup" class="popup">
+<span class="close" onclick="closePopup()">&times;</span>
+<img id="popupImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
